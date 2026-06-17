@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BigQuery Release Notes</title>
+    <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+    <main class="container">
+        <h1>BigQuery Release Notes</h1>
+        <button id="refreshBtn" class="btn">
+            Refresh <span id="spinner" class="spinner hidden"></span>
+        </button>
+        <ul id="notesList" class="notes-list"></ul>
+        <div id="tweetSection" class="tweet-section hidden">
+            <h2>Selected Update</h2>
+            <pre id="selectedContent" class="selected-content"></pre>
+            <button id="tweetBtn" class="btn">Tweet about this</button>
+        </div>
+    </main>
+    <script src="/static/main.js"></script>
+</body>
+</html>
